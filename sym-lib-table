@@ -1,5 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "TPS54202HDDCR") (type "KiCad") (uri "${KIPRJMOD}/Components/TPS54202HDDCR") (options "") (descr ""))
+	(lib (name "TPS54202HDDCR") (type "KiCad") (uri "${KIPRJMOD}/Components/TPS54202HDDCR/TPS54202HDDCR.kicad_sym") (options "") (descr ""))
 	(lib (name "MicroSD") (type "KiCad") (uri "${KIPRJMOD}/Components/MicroSD") (options "") (descr ""))
 )

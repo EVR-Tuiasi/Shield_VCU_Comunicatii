@@ -1,7 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "CDR7D28MNNP-150NC") (type "KiCad") (uri "${KIPRJMOD}/Components/CDR7D28MNNP-150NC") (options "") (descr ""))
-	(lib (name "TLV75533PDYDR") (type "KiCad") (uri "${KIPRJMOD}/Components/TLV75533PDYDR") (options "") (descr ""))
-	(lib (name "SN74LVC1G125DBVR") (type "KiCad") (uri "${KIPRJMOD}/Components/SN74LVC1G125DBVR") (options "") (descr ""))
-	(lib (name "MagIC_SMD_Wurth") (type "KiCad") (uri "${KIPRJMOD}/Components/KiCad_WPME-VDRM (rev26b)/footprints/MagIC_SMD_Wurth.pretty") (options "") (descr ""))
+	(lib (name "E32系列-PcbLib") (type "Altium Designer") (uri "/home/iojal/Documents/Documents/Luci/[EVR] Sezon_2026/MicroSD_Design_Guidelines/E32_Pcb/E32系列Pcb/E32系列-PcbLib.PcbLib") (options "") (descr ""))
 )
