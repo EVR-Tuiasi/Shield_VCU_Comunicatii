@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 74477410
+D WE-PD2 SMT Power Inductor Size 5848; L = 10 H +/-20%; IR = 2.2 A; Isat = 2.5 A; RDC = 0.1 
+K
+F https://www.we-online.com/catalog/datasheet/74477410.pdf
+$ENDCMP
+#
+#End Doc Library
